@@ -1,0 +1,12 @@
+:root {
+  --charcoal: #171614;
+  --cream: #e9d8bd;
+  --orange: #a4492d;
+  --gold: #d5b777;
+  --white: #fff;
+  --heading: 'SF Pro Rounded', 'Arial Rounded MT Bold', 'Nunito', sans-serif;
+  --sans: 'Nunito', sans-serif;
+  --serif: 'Playfair Display', Georgia, serif;
+  --button-radius: 28px;
+  --gutter: clamp(22px, 6.6vw, 104px);
+}
